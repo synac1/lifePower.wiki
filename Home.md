@@ -1,13 +1,13 @@
 Welcome to the lifePower wiki!
 
 UserDashboard
-![user](lifePower/screenshots/UpdatedUserPage.PNG)
+![user](https://github.com/synac1/lifePower/blob/master/screenshots/UpdatedUserPage.PNG)
 
 MangerDashboard
-![Manager](lifePower/screenshots/ManagerLogin.PNG)
+![Manager](https://github.com/synac1/lifePower/blob/master/screenshots/ManagerLogin.PNG)
 
 CourierDashboard
-![Courier](lifePower/screenshots/courier.PNG)
+![Courier](https://github.com/synac1/lifePower/blob/master/screenshots/courier.PNG)
 
 EnterpriseDashboard
-![Enterprise](lifePower/screenshots/enterprise.PNG)
+![Enterprise](https://github.com/synac1/lifePower/blob/master/screenshots/enterprise.PNG)
