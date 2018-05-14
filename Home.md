@@ -12,5 +12,3 @@ CourierDashboard
 EnterpriseDashboard
 ![Enterprise](https://github.com/synac1/lifePower/blob/master/screenshots/enterprise.PNG)
 
-User Manual
-![](https://imgur.com/EdWkHTU)
