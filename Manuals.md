@@ -29,3 +29,7 @@ _Two button functions:_
   * Contact information for Customer Support
   * Address for company location
 ***
+
+
+**Manager Manual**
+![](https://i.imgur.com/9IUyQqE.png)
