@@ -1,5 +1,17 @@
 Welcome to the lifePower wiki!
 
+**HomePage**
+![](https://i.imgur.com/VBO0WuY.png)
+
+**HomePage2**
+![](https://i.imgur.com/RoLGTX8.png)
+
+**HomePage3**
+![](https://i.imgur.com/NNbohLc.png)
+
+**HomePage4**
+![](https://i.imgur.com/ByJoTqv.png)
+
 UserDashboard
 ![user](https://github.com/synac1/lifePower/blob/master/screenshots/UpdatedUserPage.PNG)
 
