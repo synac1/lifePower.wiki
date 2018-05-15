@@ -12,15 +12,15 @@ Welcome to the lifePower wiki!
 **HomePage4**
 ![](https://i.imgur.com/ByJoTqv.png)
 
-UserDashboard
+**UserDashboard**
 ![user](https://github.com/synac1/lifePower/blob/master/screenshots/UpdatedUserPage.PNG)
 
-MangerDashboard
+**MangerDashboard**
 ![Manager](https://github.com/synac1/lifePower/blob/master/screenshots/ManagerLogin.PNG)
 
-CourierDashboard
+**CourierDashboard**
 ![Courier](https://github.com/synac1/lifePower/blob/master/screenshots/courier.PNG)
 
-EnterpriseDashboard
+**EnterpriseDashboard**
 ![Enterprise](https://github.com/synac1/lifePower/blob/master/screenshots/enterprise.PNG)
 
