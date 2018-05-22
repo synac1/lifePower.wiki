@@ -1,5 +1,6 @@
 Welcome to the lifePower wiki!
-Click on the tab of the right to see the pages
+*  Click on the tab of the right to see the pages
+----
 **HomePage**
 ![](https://i.imgur.com/VBO0WuY.png)
 
